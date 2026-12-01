@@ -1,0 +1,20 @@
+# Ignorar la carpeta de datos de Kaggle
+kaggle/
+data/
+outputs/
+test_parciales/
+
+# Ignorar archivos de datos pesados por extensión
+*.tsv
+*.edf
+*.bdf
+*.set
+*.fdt
+*.vhdr
+*.vmrk
+*.eeg
+*.csv
+*.zip
+*.h5
+*.json
+*.fif
